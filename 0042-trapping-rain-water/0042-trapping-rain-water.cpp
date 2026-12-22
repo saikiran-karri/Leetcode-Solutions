@@ -1,8 +1,9 @@
 class Solution {
 public:
     int trap(vector<int>& height) {
-        int leftMax=0;
-        int rightMax=0;
+        int n=height.size()-1;
+        int leftMax=height[0];
+        int rightMax=height[n];
         int water=0;
         int left=0;
         int right=height.size()-1;
