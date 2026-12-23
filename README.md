@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/saikiran-karri/Leetcode-Solutions/tree/master/0085-maximal-rectangle) |
 | [0088-merge-sorted-array](https://github.com/saikiran-karri/Leetcode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/saikiran-karri/Leetcode-Solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0540-single-element-in-a-sorted-array](https://github.com/saikiran-karri/Leetcode-Solutions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/saikiran-karri/Leetcode-Solutions/tree/master/0704-binary-search) |
 | [0741-cherry-pickup](https://github.com/saikiran-karri/Leetcode-Solutions/tree/master/0741-cherry-pickup) |
 | [1463-cherry-pickup-ii](https://github.com/saikiran-karri/Leetcode-Solutions/tree/master/1463-cherry-pickup-ii) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/saikiran-karri/Leetcode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
+| [0540-single-element-in-a-sorted-array](https://github.com/saikiran-karri/Leetcode-Solutions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/saikiran-karri/Leetcode-Solutions/tree/master/0704-binary-search) |
 ## Divide and Conquer
 |  |
